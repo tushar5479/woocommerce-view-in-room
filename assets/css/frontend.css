@@ -1,0 +1,250 @@
+.wcvir-room-card {
+	--wcvir-card-accent: #9d968a;
+	--wcvir-card-border: #9d968a;
+	--wcvir-card-text: #9d968a;
+	--wcvir-card-muted: #9d968a;
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 320px;
+	border: 1px solid var(--wcvir-card-border);
+	border-radius: 12px;
+	padding: 17px;
+	margin: 24px 0;
+	color: var(--wcvir-card-text);
+	background: rgba(255, 255, 255, 0.028);
+}
+
+.wcvir-room-card *,
+.wcvir-room-card *::before,
+.wcvir-room-card *::after {
+	box-sizing: border-box;
+}
+
+.wcvir-room-card .wcvir-room-card-title {
+	display: block;
+	margin: 0 0 14px;
+	padding: 0;
+	font-size: 11px !important;
+	line-height: 1.35 !important;
+	font-weight: 600;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: var(--wcvir-card-muted);
+	white-space: nowrap;
+}
+
+.wcvir-room-card .wcvir-card-heading {
+	font-size: 11px !important;
+	line-height: 1.35 !important;
+}
+
+.wcvir-room-scene {
+	position: relative;
+	overflow: hidden;
+	line-height: 0;
+	border-radius: 8px;
+	background: #f4f1ed;
+}
+
+.wcvir-room-background {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+.wcvir-room-card .wcvir-room-scene > img.wcvir-room-artwork {
+	display: block;
+	position: absolute;
+	left: 14.7% !important;
+	top: 11.2% !important;
+	width: 64.3% !important;
+	height: 34.6% !important;
+	min-width: 0;
+	min-height: 0;
+	max-width: none !important;
+	max-height: none !important;
+	border: 0 !important;
+	box-shadow: inset 0 0 14px rgba(0, 0, 0, 0.45);
+	background: #fff;
+	object-fit: cover !important;
+	object-position: center center;
+	filter: brightness(0.9) contrast(0.96);
+	z-index: 2;
+}
+
+.wcvir-room-artwork-link {
+	position: absolute;
+	left: 14.7% !important;
+	top: 11.2% !important;
+	width: 64.3% !important;
+	height: 34.6% !important;
+	z-index: 3;
+	border-radius: 2px;
+	pointer-events: none;
+}
+
+.wcvir-card-description {
+	margin: 14px 0 16px;
+	font-size: 13px;
+	line-height: 1.5;
+	color: var(--wcvir-card-muted);
+}
+
+.wcvir-room-card .wcvir-button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	width: 100%;
+	min-height: 44px;
+	padding: 10px 14px;
+	border: 1px solid var(--wcvir-card-border);
+	border-radius: 6px;
+	background: transparent !important;
+	color: #9d968a !important;
+	font: inherit;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.wcvir-room-card .wcvir-button:hover,
+.wcvir-room-card .wcvir-button:focus,
+.wcvir-room-card .wcvir-button:focus-visible {
+	background-color: #9d968a !important;
+	border-color: #9d968a !important;
+	color: #fff !important;
+	text-decoration: none !important;
+	outline: 2px solid transparent;
+	box-shadow: 0 0 0 3px rgba(157, 150, 138, 0.22);
+}
+
+.wcvir-close:hover,
+.wcvir-close:focus-visible {
+	border-color: #9d968a;
+	outline: 2px solid transparent;
+	box-shadow: 0 0 0 3px rgba(157, 150, 138, 0.22);
+}
+
+.wcvir-button-icon {
+	font-size: 14px;
+	line-height: 1;
+}
+
+.wcvir-modal[hidden] {
+	display: none;
+}
+
+.wcvir-modal {
+	position: fixed;
+	inset: 0;
+	z-index: 999999;
+	display: grid;
+	place-items: center;
+	padding: 22px;
+}
+
+.wcvir-modal-overlay {
+	position: absolute;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.72);
+}
+
+.wcvir-dialog {
+	position: relative;
+	width: min(980px, 100%);
+	max-height: calc(100vh - 44px);
+	overflow: auto;
+	border-radius: 8px;
+	background: Canvas;
+	color: CanvasText;
+	box-shadow: 0 24px 90px rgba(0, 0, 0, 0.45);
+	padding: 18px;
+}
+
+.wcvir-dialog-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: 14px;
+}
+
+.wcvir-dialog-header h2 {
+	margin: 0;
+	font-size: 18px !important;
+	line-height: 1.3 !important;
+}
+
+.wcvir-close {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	border: 1px solid var(--wcvir-card-border);
+	border-radius: 6px;
+	background: transparent;
+	color: inherit;
+	font-size: 28px;
+	line-height: 1;
+	cursor: pointer;
+}
+
+.wcvir-room-scene-large {
+	width: 100%;
+	max-height: calc(100vh - 150px);
+}
+
+.wcvir-dialog .wcvir-room-scene-large > img.wcvir-room-artwork {
+	left: 9.7% !important;
+	top: 6.5% !important;
+	width: 77% !important;
+	height: 72.6% !important;
+	object-fit: cover !important;
+}
+
+.wcvir-dialog .wcvir-room-scene-large > .wcvir-room-artwork-link {
+	left: 9.7% !important;
+	top: 6.5% !important;
+	width: 77% !important;
+	height: 72.6% !important;
+}
+
+.wcvir-admin-fallback {
+	margin: 16px 0;
+	padding: 12px;
+	border-left: 4px solid #dba617;
+	background: #fff8e5;
+	color: #5f4700;
+}
+
+.wcvir-modal-open {
+	overflow: hidden;
+}
+
+@media (max-width: 640px) {
+	.wcvir-room-card {
+		max-width: none;
+		padding: 14px;
+	}
+
+	.wcvir-modal {
+		padding: 10px;
+	}
+
+	.wcvir-dialog {
+		max-height: calc(100vh - 20px);
+		padding: 12px;
+	}
+
+	.wcvir-room-scene-large {
+		max-height: calc(100vh - 110px);
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.wcvir-button,
+	.wcvir-close {
+		transition: border-color 160ms ease, box-shadow 160ms ease;
+	}
+}
